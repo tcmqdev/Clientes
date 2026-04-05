@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Clientes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <h2>Cadastro de Clientes</h2>
+        
+        <!-- Remoção do comportamento padrão de atualizar a página -->
+        <form id="clienteForm" onsubmit="return false;">
+            <input id="cliente" type="text" placeholder="Nome do Cliente" required>
+            <!-- Adicionado o campo de e-mail com ID correspondente ao JS -->
+            <input id="email" type="email" placeholder="E-mail do Cliente" required>
+            
+            <button id="add" type="button">Adicionar</button>
+        </form>
+
+        <!-- ID alterado para 'listaClientes' para bater com o scripts.js -->
+        <ul id="listaClientes">
+            <!-- Os clientes aparecerão aqui via JavaScript -->
+        </ul>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
